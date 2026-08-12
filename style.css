@@ -1,0 +1,282 @@
+.container
+{
+    max-width: 1100px;
+    margin: auto;
+}
+body
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head-contact
+{
+    display: flex;
+    justify-content: space-between;
+}
+.headnav
+{
+    color: white;
+    font-weight: 500;
+}
+.headerr
+{
+    background-color: #333333;
+    height: 10vh;
+    padding: 10px 13rem;
+}
+a
+{
+    text-decoration: none;
+}
+li
+{
+    list-style: none;
+}
+.navbar
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    color: white;
+}
+.menu
+{
+    display: flex;
+    gap: 3em;
+    font-size: 19px;
+}
+.linkss
+{
+    color: white;
+}
+.linkss:hover
+{
+    color:#f7c08a ;
+    background-color:gray;
+    border: none;
+    padding: 20px 20px;
+    transition: 1s;
+    border-radius: 10px;
+    border: 4px solid rgb(3, 3, 3);
+}
+#page2
+{
+    height: 100vh;
+    background-image: url("img/test-bg.jpg");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#page2 .contentee
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 15rem;
+}
+#page2 .contentee h1
+{
+    color: white;
+    font-size: 60px;
+}
+#page2 .contentee h1 span
+{
+    color: #f7c08a;
+}
+#page2 .contentee p
+{
+    color: white;
+    font-size: 20px;
+}
+#page2 .contentee .aboulink
+{
+    background-color: #333333;
+    border: none;
+    padding: 20px 30px;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+#page2 .contentee .aboulink:hover
+{
+    background-color: #f7c08a;
+    transition: 2s;
+}
+#page3
+{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 50vh;
+    background-color: #333333;
+}
+#page3 .contentpage
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 4rem;
+    margin-left: 50%;
+}
+#page3 .contentpage h1
+{
+    font-size: 40px;
+    color: white;
+}
+#page3 .contentpage h1 span
+{
+    color: #f7c08a;
+}
+#page3 .contentpage p
+{
+    color: white;
+}
+#page3 .contentpage a
+{
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+#page3 .contentpage a:hover
+{
+    background-color: #f7c08a;
+    transition: 2s;
+}
+#activiy
+{
+    height: 38vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#activiy .contentttt
+{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+#activiy .contentttt .box
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+#activiy .contentttt .boxx
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: #f7c08a;
+    padding: 82px 0;
+}
+#fotter
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    background-color: #333333;
+}
+#fotter h2
+{
+    color: white;
+}
+
+
+@media (max-width:1000px)
+{
+    #page2 .contentee p
+    {
+        padding: 30px;
+    }
+    .navbar
+    {
+        padding: 30px 0;
+    }
+    .headnav
+    {
+        padding: 25px 0;
+        position: relative;
+        right: 50px;
+    }
+    #page3 .contentpage
+    {
+        position: relative;
+        right: 60px;
+    }
+    #activiy
+    {
+        height: auto;
+    }
+    #page3
+    {
+        padding-top: 10px;
+        height: auto;
+    }
+    @media(max-width:600px)
+    {
+        html,body
+        {
+            overflow-x: hidden;
+        }
+        .headnav
+        {
+            font-size: 20px;
+            display: flex;
+            text-align: center;
+        }
+        .menu
+        {
+            font-size: 20px;
+        }
+        .head-contact
+        {
+            display: block;
+        }
+        .headerr
+        {
+            height: auto;
+        }
+        .navbar
+        {
+            position: relative;
+            right:30px;
+        }
+        #page2 .contentee h1
+        {
+            font-size: 45px;
+        }
+        #activiy
+        {
+            height: auto;
+        }
+        #page3 .contentpage
+        {
+            margin-left: 40%;
+        }
+        #page3 .contentpage h1
+        {
+            font-size: 25px;
+        }
+        #fotter h2
+        {
+            font-size: 18px;
+        }
+    }
+}

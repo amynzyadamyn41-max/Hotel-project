@@ -1,0 +1,261 @@
+.container
+{
+    max-width: 1100px;
+    margin: auto;
+}
+body
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head-contact
+{
+    display: flex;
+    justify-content: space-between;
+}
+.headnav
+{
+    color: white;
+    font-weight: 500;
+}
+.headerr
+{
+    background-color: #333333;
+    height: 10vh;
+    padding: 10px 13rem;
+}
+a
+{
+    text-decoration: none;
+}
+li
+{
+    list-style: none;
+}
+.navbar
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    color: white;
+}
+.menu
+{
+    display: flex;
+    gap: 3em;
+    font-size: 19px;
+}
+.linkss
+{
+    color: white;
+}
+.linkss:hover
+{
+    color:#f7c08a ;
+    background-color:gray;
+    border: none;
+    padding: 20px 20px;
+    transition: 1s;
+    border-radius: 10px;
+    border: 4px solid rgb(3, 3, 3);
+}
+#content1
+{
+    background-color:white;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#content1 .about_content
+{
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+}
+#content1 .about_content h1
+{
+    color: black; 
+    font-size: 33px;
+}
+#content1 .about_content h1 span
+{
+    color: #f7c08a;
+}
+.image
+{
+    width: 450px;
+    height: 250px;
+    border-radius: 50%;
+}
+#finalys
+{
+    height: 60vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#finalys .big-box
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 2rem;
+}
+#finalys .big-box .one_box
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f7c08a;
+    height: 20vh;
+    gap: 2rem;
+    padding: 0 15px;
+    border-radius: 20px;
+}
+#finalys .big-box .one_box img
+{
+    width: 130px;
+    height: 120px;
+    border-radius: 50%;
+}
+#finalys .big-box .two-box
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f7c08a;
+    height: 20vh;
+    gap: 2rem;
+    padding: 0 15px;
+    border-radius: 20px;
+}
+#finalys .big-box .two-box img
+{
+    width: 130px;
+    height: 120px;
+    border-radius: 50%;
+}
+.footer
+{
+    background-color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+}
+.content
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content h4
+{
+    color: white;
+}
+@media(max-width:1000px)
+{
+    #page2 .contentee p
+    {
+        padding: 30px;
+    }
+    .navbar
+    {
+        padding: 30px 0;
+    }
+    .headnav
+    {
+        padding: 25px 0;
+        position: relative;
+        right: 50px;
+        bottom: 5px;
+    }
+    #content1
+    {
+        padding: 25px;
+    }
+    #finalys
+    {
+        padding: 25px;
+    }
+    @media(max-width:600px)
+    {
+        html,body
+        {
+            overflow-x: hidden;
+        }
+        .headnav
+        {
+            font-size: 20px;
+            display: flex;
+            text-align: center;
+        }
+        .menu
+        {
+            font-size: 20px;
+        }
+        .head-contact
+        {
+            display: block;
+        }
+        .headerr
+        {
+            height: auto;
+        }
+        .navbar
+        {
+            position: relative;
+            right:30px;
+        }
+        #content1
+        {
+            padding: 0px 20px;
+        }
+        .image
+        {
+            width: 160px;
+            height: 100px;
+        }
+        #content1 .about_content
+        {
+            gap: 2rem;
+        }
+        #content1 .about_content h1
+        {
+            font-size: 20px;
+        }
+        #content1
+        {
+            height: auto;
+        }
+        #finalys .big-box .one_box
+        {
+            height: auto;
+            padding: 20px 10px;
+        }
+        #finalys .big-box .two-box
+        {
+            height: auto;
+            padding: 20px 10px;
+        }
+        #finalys
+        {
+            height: auto;
+        }
+    }
+
+}
+
+
